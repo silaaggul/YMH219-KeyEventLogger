@@ -45,14 +45,16 @@ Föydeki sınırlara uyulmuştur:
 - Kayıtlar ağa gönderilmez; yalnızca yerel liste ve isteğe bağlı yerel dosya
 
 ## Ekran görüntüleri
+<p>
+<img width="812" height="598" src="https://github.com/user-attachments/assets/6286c3f9-62e4-4da7-97f1-135502730cc0" />
+</p>
 
-### Kayıt açık
+<br/>
 
-![Kayıt açık](screenshots/01-kayit-acik.png)
+<p>
+<img width="817" height="595" src="https://github.com/user-attachments/assets/f5971f81-5de0-46e0-bf5a-0c9172d7a23a" />
+</p>
 
-### Durdurulmuş kayıt / dosya
-
-![Durdur ve kaydet](screenshots/02-durdur-kaydet.png)
 
 ## Bilinen sınırlamalar
 
