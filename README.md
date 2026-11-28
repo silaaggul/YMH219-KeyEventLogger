@@ -26,7 +26,7 @@ Harici NuGet paketi yoktur.
 
 ## Kurulum ve çalıştırma
 
-1. Visual Studio 2022 ile `YMH219-KeyEventLogger.sln` dosyasını açın
+1. Visual Studio 2022 ile `YMH219-KeyEventLogger.sln` dosyasını açın.
 2. F5 ile çalıştırın.
 3. **Başlat**’a basın, pencereye tıklayıp odaklayın, tuşlara basın
 4. İsterseniz **TXT Kaydet** ile dosyaya yazın.
