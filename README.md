@@ -1,6 +1,6 @@
 # YMH219-KeyEventLogger
 
-Eğitsel klavye olay kaydedici. Uygulama **yalnızca kendi penceresi odaktayken** `KeyDown`, `KeyUp` ve `KeyPress` olaylarını listeler. Sistem genelinde hook, gizli çalışma veya ağ gönderimi **yoktur**.
+Eğitsel klavye olay kaydedici. Uygulama **yalnızca kendi penceresi odaktayken** `KeyDown`, `KeyUp` ve `KeyPress` olaylarını listeler. Sistem genelinde hook, gizli çalışma veya ağ gönderimi **yoktur**
 
 **Öğrenci:** Sıla Ağgül  
 **Öğrenci No:** 250541020  
