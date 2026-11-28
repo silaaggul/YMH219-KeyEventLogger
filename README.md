@@ -12,7 +12,7 @@ Eğitsel klavye olay kaydedici. Uygulama **yalnızca kendi penceresi odaktayken*
 - Windows Forms
 - Dosya işlemleri (`StreamWriter`)
 
-Harici NuGet paketi yoktur.
+Harici NuGet paketi yoktur
 
 ## Temel özellikler
 
